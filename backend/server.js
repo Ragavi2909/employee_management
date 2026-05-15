@@ -1,6 +1,6 @@
 const express = require("express");  //imports express package
 
-const app = express();
+const app = express(); //creates the express application
 
 app.get("/",function(req,res){
     res.send("Server running");
