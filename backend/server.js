@@ -1,11 +1,12 @@
-const express = require("express");  //imports express package
+const express = require("express"); //importimg express
+const app = express(); //express application
+app.use(express.json()); //middleware
 
-const app = express(); //creates the express application
-
-app.get("/",function(req,res){
-    res.send("Server running");
+app.post("/employees",function(req,res){
+    console.log(req.body);
+    res.send("Employee received");
 });
 
-app.listen(3000, function(){
-    console.log("Server is running on port 3000");
+app.listen(3000,function(){
+    console.log("server is running on port 3000");
 });
